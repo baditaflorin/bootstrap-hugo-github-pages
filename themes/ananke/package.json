@@ -41,7 +41,7 @@
     "@biomejs/biome": "1.9.4",
     "@davidsneighbour/markdownlint-config": "2025.1.1",
     "@davidsneighbour/release-config": "2025.1.1",
-    "@davidsneighbour/tools": "2025.1.1",
+    "@davidsneighbour/tools": "2025.3.9",
     "dotenv": "16.4.7"
   },
   "scripts": {

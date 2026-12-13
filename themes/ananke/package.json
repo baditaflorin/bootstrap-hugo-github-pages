@@ -32,7 +32,7 @@
     "gohugo-module"
   ],
   "dependencies": {
-    "cssnano": "7.0.6",
+    "cssnano": "10.1.1",
     "postcss": "8.5.3",
     "postcss-preset-env": "10.1.5",
     "tachyons": "4.12.0"
